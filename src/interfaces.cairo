@@ -1,10 +1,10 @@
+use ekubo::extensions::oracle::IOracleDispatcher;
 use ekubo::interfaces::core::ICoreDispatcher;
 use ekubo::interfaces::extensions::twamm::OrderKey;
 use ekubo::interfaces::positions::IPositionsDispatcher;
-use ekubo::interfaces::token_registry::ITokenRegistryDispatcher;
+use ekubo::lens::token_registry::ITokenRegistryDispatcher;
 use ekubo::types::i129::i129;
 use ekubo::types::keys::PoolKey;
-use ekubo_oracle_extension::oracle::IOracleDispatcher;
 use starknet::ContractAddress;
 
 #[starknet::interface]

@@ -3,17 +3,15 @@ pub mod TicketMaster {
     use core::array::ArrayTrait;
     use core::hash::{HashStateExTrait, HashStateTrait};
     use core::poseidon::PoseidonTrait;
+    use ekubo::extensions::oracle::{IOracleDispatcher, IOracleDispatcherTrait};
     use ekubo::interfaces::core::{ICoreDispatcher, ICoreDispatcherTrait};
     use ekubo::interfaces::erc20::IERC20Dispatcher as IERC20DispatcherEkubo;
     use ekubo::interfaces::erc721::{IERC721Dispatcher, IERC721DispatcherTrait};
     use ekubo::interfaces::extensions::twamm::OrderKey;
     use ekubo::interfaces::positions::{IPositionsDispatcher, IPositionsDispatcherTrait};
-    use ekubo::interfaces::token_registry::{
-        ITokenRegistryDispatcher, ITokenRegistryDispatcherTrait,
-    };
+    use ekubo::lens::token_registry::{ITokenRegistryDispatcher, ITokenRegistryDispatcherTrait};
     use ekubo::types::i129::i129;
     use ekubo::types::keys::PoolKey;
-    use ekubo_oracle_extension::oracle::{IOracleDispatcher, IOracleDispatcherTrait};
     use openzeppelin_access::ownable::OwnableComponent;
     use openzeppelin_token::erc20::ERC20Component;
     use openzeppelin_token::erc20::interface::{IERC20Dispatcher, IERC20DispatcherTrait};

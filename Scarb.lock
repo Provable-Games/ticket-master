@@ -4,15 +4,7 @@ version = 1
 [[package]]
 name = "ekubo"
 version = "0.1.0"
-source = "git+https://github.com/EkuboProtocol/abis.git#f4a16b95967c5596d5a3cd4e0422bb9a2e3eb017"
-
-[[package]]
-name = "ekubo_oracle_extension"
-version = "0.1.0"
-source = "git+https://github.com/EkuboProtocol/oracle-extension.git?tag=v1.1.0#993bc0eef55ae5cbcb384f83d82d98c239b23b4f"
-dependencies = [
- "ekubo",
-]
+source = "git+https://github.com/EkuboProtocol/starknet-contracts.git?rev=cf2e95fd124bfb19491e1a7da9ffba4b63cc6c4e#cf2e95fd124bfb19491e1a7da9ffba4b63cc6c4e"
 
 [[package]]
 name = "openzeppelin_access"
@@ -83,7 +75,6 @@ name = "ticket_master"
 version = "0.1.0"
 dependencies = [
  "ekubo",
- "ekubo_oracle_extension",
  "openzeppelin_access",
  "openzeppelin_macros",
  "openzeppelin_token",
