@@ -37,7 +37,7 @@ fuzzer_seed = 1
 
 [[tool.snforge.fork]]
 name = "mainnet"
-url = "https://api.cartridge.gg/x/starknet/mainnet/rpc/v0_9"
+url = "https://rpc.provable.games/rpc"
 block_id.tag = "latest"
 
 [[tool.snforge.fork]]
