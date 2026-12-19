@@ -11,8 +11,7 @@ starknet = "2.12.2"
 openzeppelin_token = "2.0.0"
 openzeppelin_access = "2.0.0"
 openzeppelin_macros = "2.0.0"
-ekubo = { git = "https://github.com/EkuboProtocol/abis.git" }
-ekubo_oracle_extension = { git = "https://github.com/EkuboProtocol/oracle-extension.git", tag = "v1.1.0" }
+ekubo = { git = "https://github.com/EkuboProtocol/starknet-contracts.git", rev = "cf2e95fd124bfb19491e1a7da9ffba4b63cc6c4e" }
 
 [dev-dependencies]
 snforge_std = "0.49.0"
@@ -38,7 +37,7 @@ fuzzer_seed = 1
 
 [[tool.snforge.fork]]
 name = "mainnet"
-url = "https://api.cartridge.gg/x/starknet/mainnet/rpc/v0_9"
+url = "https://rpc.provable.games/rpc"
 block_id.tag = "latest"
 
 [[tool.snforge.fork]]
